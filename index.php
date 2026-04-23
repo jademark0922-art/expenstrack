@@ -15,11 +15,10 @@ $user = getCurrentUser();
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<!-- ════════ ENTRY SCREEN ════════ -->
+<!-- ENTRY SCREEN --> 
 <div id="entry-screen" <?= $user ? 'style="display:none"' : '' ?>>
   <div class="entry-card">
-    <div class="entry-logo">M</div>
+    <div class="entry-logo">₱</div>
     <h1>Expense Tracker</h1>
     <p>Enter your name to track your personal expenses &amp; income</p>
     <input type="text" id="entry-name" placeholder="Your name…" autocomplete="off" />
@@ -27,7 +26,7 @@ $user = getCurrentUser();
   </div>
 </div>
 
-<!-- ════════ APP ════════ -->
+<!-- APP  -->
 <div id="app" <?= $user ? 'style="display:block"' : 'style="display:none"' ?>>
 
   <nav class="topbar">
